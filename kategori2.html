@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ตัวเลข วัน และเวลา | Belajar Bahasa Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <nav aria-label="เมนูหลัก">
+      <span class="brand">🇮🇩 Belajar Bahasa Indonesia</span>
+      <a href="index.html">หน้าหลัก</a>
+      <a href="kategori1.html">หมวด 1</a>
+      <a href="kategori2.html" aria-current="page">หมวด 2</a>
+      <a href="kategori3.html">หมวด 3</a>
+      <a href="kategori4.html">หมวด 4</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <div class="hero">
+      <p>หมวดที่ 2 🕒</p>
+      <h1>ตัวเลข วัน และเวลา</h1>
+      <p lang="id">Angka, Hari dan Waktu</p>
+    </div>
+
+    <!-- ===== คำศัพท์ ===== -->
+    <section>
+      <h2>คำศัพท์ • Kosakata</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Bahasa Indonesia</th>
+            <th>ภาษาไทย</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td lang="id">Satu</td><td>หนึ่ง</td></tr>
+          <tr><td lang="id">Dua</td><td>สอง</td></tr>
+          <tr><td lang="id">Tiga</td><td>สาม</td></tr>
+          <tr><td lang="id">Empat</td><td>สี่</td></tr>
+          <tr><td lang="id">Lima</td><td>ห้า</td></tr>
+          <tr><td lang="id">Enam</td><td>หก</td></tr>
+          <tr><td lang="id">Tujuh</td><td>เจ็ด</td></tr>
+          <tr><td lang="id">Delapan</td><td>แปด</td></tr>
+          <tr><td lang="id">Sembilan</td><td>เก้า</td></tr>
+          <tr><td lang="id">Sepuluh</td><td>สิบ</td></tr>
+          <tr><td lang="id">Senin</td><td>จันทร์</td></tr>
+          <tr><td lang="id">Selasa</td><td>อังคาร</td></tr>
+          <tr><td lang="id">Rabu</td><td>พุธ</td></tr>
+          <tr><td lang="id">Kamis</td><td>พฤหัสบดี</td></tr>
+          <tr><td lang="id">Jumat</td><td>ศุกร์</td></tr>
+          <tr><td lang="id">Sabtu</td><td>เสาร์</td></tr>
+          <tr><td lang="id">Minggu</td><td>อาทิตย์</td></tr>
+          <tr><td lang="id">Pukul delapan</td><td>แปดโมง</td></tr>
+          <tr><td lang="id">Hari ini</td><td>วันนี้</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== บทสนทนา ===== -->
+    <section>
+      <h2>บทสนทนา • Percakapan</h2>
+      <div class="dialog">
+        <strong lang="id">A: Hari ini hari apa?</strong>
+        <div class="muted">วันนี้วันอะไร</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Hari ini hari Senin.</strong>
+        <div class="muted">วันนี้วันจันทร์</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">A: Sekarang pukul berapa?</strong>
+        <div class="muted">ตอนนี้กี่โมง</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Pukul delapan.</strong>
+        <div class="muted">แปดโมง</div>
+      </div>
+    </section>
+
+    <!-- ===== แบบทดสอบ ===== -->
+    <section>
+      <h2>แบบทดสอบ • Latihan</h2>
+      <form class="quiz">
+        <fieldset data-answer="0" data-correct="หนึ่ง">
+          <legend>1. Satu หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q0" value="0" required> หนึ่ง</label>
+          <label><input type="radio" name="q0" value="1" required> สอง</label>
+          <label><input type="radio" name="q0" value="2" required> สาม</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="สอง">
+          <legend>2. Dua หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q1" value="0" required> สาม</label>
+          <label><input type="radio" name="q1" value="1" required> สี่</label>
+          <label><input type="radio" name="q1" value="2" required> สอง</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="1" data-correct="สาม">
+          <legend>3. Tiga หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q2" value="0" required> ห้า</label>
+          <label><input type="radio" name="q2" value="1" required> สาม</label>
+          <label><input type="radio" name="q2" value="2" required> สี่</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="0" data-correct="สี่">
+          <legend>4. Empat หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q3" value="0" required> สี่</label>
+          <label><input type="radio" name="q3" value="1" required> ห้า</label>
+          <label><input type="radio" name="q3" value="2" required> หก</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="ห้า">
+          <legend>5. Lima หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q4" value="0" required> หก</label>
+          <label><input type="radio" name="q4" value="1" required> เจ็ด</label>
+          <label><input type="radio" name="q4" value="2" required> ห้า</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <button type="submit">ตรวจคำตอบ</button>
+        <button type="reset">ทำใหม่</button>
+        <p class="result" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ===== ปุ่มนำทาง ===== -->
+    <div class="actions">
+      <a class="btn" href="index.html">หน้าหลัก</a>
+      <a class="btn" href="kategori3.html">หมวดถัดไป →</a>
+    </div>
+  </main>
+
+  <footer>Belajar Bahasa Indonesia • เรียนรู้ภาษาอินโดนีเซียด้วยตนเอง</footer>
+
+</body>
+</html>

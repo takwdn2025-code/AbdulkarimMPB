@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>อาหารและการซื้อสินค้า | Belajar Bahasa Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <nav aria-label="เมนูหลัก">
+      <span class="brand">🇮🇩 Belajar Bahasa Indonesia</span>
+      <a href="index.html">หน้าหลัก</a>
+      <a href="kategori1.html">หมวด 1</a>
+      <a href="kategori2.html">หมวด 2</a>
+      <a href="kategori3.html">หมวด 3</a>
+      <a href="kategori4.html" aria-current="page">หมวด 4</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <div class="hero">
+      <p>หมวดที่ 4 🛍️</p>
+      <h1>อาหารและการซื้อสินค้า</h1>
+      <p lang="id">Makanan dan Berbelanja</p>
+    </div>
+
+    <!-- ===== คำศัพท์ ===== -->
+    <section>
+      <h2>คำศัพท์ • Kosakata</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Bahasa Indonesia</th>
+            <th>ภาษาไทย</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td lang="id">Nasi</td><td>ข้าวสวย</td></tr>
+          <tr><td lang="id">Ayam</td><td>ไก่</td></tr>
+          <tr><td lang="id">Ikan</td><td>ปลา</td></tr>
+          <tr><td lang="id">Air putih</td><td>น้ำเปล่า</td></tr>
+          <tr><td lang="id">Harga</td><td>ราคา</td></tr>
+          <tr><td lang="id">Murah</td><td>ราคาถูก</td></tr>
+          <tr><td lang="id">Mahal</td><td>ราคาแพง</td></tr>
+          <tr><td lang="id">Berapa harganya?</td><td>ราคาเท่าไร</td></tr>
+          <tr><td lang="id">Saya mau membeli</td><td>ฉันต้องการซื้อ</td></tr>
+          <tr><td lang="id">Uang</td><td>เงิน</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== บทสนทนา ===== -->
+    <section>
+      <h2>บทสนทนา • Percakapan</h2>
+      <div class="dialog">
+        <strong lang="id">A: Saya mau membeli nasi goreng.</strong>
+        <div class="muted">ฉันต้องการซื้อข้าวผัด</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Baik. Mau minum apa?</strong>
+        <div class="muted">ได้ค่ะ ต้องการดื่มอะไร</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">A: Air putih. Berapa harganya?</strong>
+        <div class="muted">น้ำเปล่า ราคาเท่าไร</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Dua puluh ribu rupiah.</strong>
+        <div class="muted">สองหมื่นรูเปียห์</div>
+      </div>
+    </section>
+
+    <!-- ===== แบบทดสอบ ===== -->
+    <section>
+      <h2>แบบทดสอบ • Latihan</h2>
+      <form class="quiz">
+        <fieldset data-answer="0" data-correct="ข้าวสวย">
+          <legend>1. Nasi หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q0" value="0" required> ข้าวสวย</label>
+          <label><input type="radio" name="q0" value="1" required> ไก่</label>
+          <label><input type="radio" name="q0" value="2" required> ปลา</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="ไก่">
+          <legend>2. Ayam หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q1" value="0" required> ปลา</label>
+          <label><input type="radio" name="q1" value="1" required> น้ำเปล่า</label>
+          <label><input type="radio" name="q1" value="2" required> ไก่</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="1" data-correct="ปลา">
+          <legend>3. Ikan หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q2" value="0" required> ราคา</label>
+          <label><input type="radio" name="q2" value="1" required> ปลา</label>
+          <label><input type="radio" name="q2" value="2" required> น้ำเปล่า</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="0" data-correct="น้ำเปล่า">
+          <legend>4. Air putih หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q3" value="0" required> น้ำเปล่า</label>
+          <label><input type="radio" name="q3" value="1" required> ราคา</label>
+          <label><input type="radio" name="q3" value="2" required> ราคาถูก</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="ราคา">
+          <legend>5. Harga หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q4" value="0" required> ราคาถูก</label>
+          <label><input type="radio" name="q4" value="1" required> ราคาแพง</label>
+          <label><input type="radio" name="q4" value="2" required> ราคา</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <button type="submit">ตรวจคำตอบ</button>
+        <button type="reset">ทำใหม่</button>
+        <p class="result" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ===== ปุ่มนำทาง ===== -->
+    <div class="actions">
+      <a class="btn" href="index.html">หน้าหลัก</a>
+    </div>
+  </main>
+
+  <footer>Belajar Bahasa Indonesia • เรียนรู้ภาษาอินโดนีเซียด้วยตนเอง</footer>
+
+</body>
+</html>

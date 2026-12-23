@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>การทักทายและแนะนำตัว | Belajar Bahasa Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <nav aria-label="เมนูหลัก">
+      <span class="brand">🇮🇩 Belajar Bahasa Indonesia</span>
+      <a href="index.html">หน้าหลัก</a>
+      <a href="kategori1.html" aria-current="page">หมวด 1</a>
+      <a href="kategori2.html">หมวด 2</a>
+      <a href="kategori3.html">หมวด 3</a>
+      <a href="kategori4.html">หมวด 4</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <div class="hero">
+      <p>หมวดที่ 1 👋</p>
+      <h1>การทักทายและแนะนำตัว</h1>
+      <p lang="id">Salam dan Perkenalan</p>
+    </div>
+
+    <!-- ===== คำศัพท์ ===== -->
+    <section>
+      <h2>คำศัพท์ • Kosakata</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Bahasa Indonesia</th>
+            <th>ภาษาไทย</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td lang="id">Selamat pagi</td><td>สวัสดีตอนเช้า</td></tr>
+          <tr><td lang="id">Selamat siang</td><td>สวัสดีตอนกลางวัน</td></tr>
+          <tr><td lang="id">Apa kabar?</td><td>สบายดีไหม</td></tr>
+          <tr><td lang="id">Baik</td><td>สบายดี</td></tr>
+          <tr><td lang="id">Terima kasih</td><td>ขอบคุณ</td></tr>
+          <tr><td lang="id">Nama saya ...</td><td>ฉันชื่อ ...</td></tr>
+          <tr><td lang="id">Saya berasal dari Thailand</td><td>ฉันมาจากประเทศไทย</td></tr>
+          <tr><td lang="id">Sampai jumpa</td><td>แล้วพบกันใหม่</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== บทสนทนา ===== -->
+    <section>
+      <h2>บทสนทนา • Percakapan</h2>
+      <div class="dialog">
+        <strong lang="id">A: Selamat pagi! Apa kabar?</strong>
+        <div class="muted">สวัสดีตอนเช้า สบายดีไหม</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Baik, terima kasih.</strong>
+        <div class="muted">สบายดี ขอบคุณ</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">A: Siapa nama Anda?</strong>
+        <div class="muted">คุณชื่ออะไร</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Nama saya Amina.</strong>
+        <div class="muted">ฉันชื่ออามีนา</div>
+      </div>
+    </section>
+
+    <!-- ===== แบบทดสอบ ===== -->
+    <section>
+      <h2>แบบทดสอบ • Latihan</h2>
+      <form class="quiz">
+        <fieldset data-answer="0" data-correct="สวัสดีตอนเช้า">
+          <legend>1. Selamat pagi หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q0" value="0" required> สวัสดีตอนเช้า</label>
+          <label><input type="radio" name="q0" value="1" required> สวัสดีตอนกลางวัน</label>
+          <label><input type="radio" name="q0" value="2" required> สบายดีไหม</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="สวัสดีตอนกลางวัน">
+          <legend>2. Selamat siang หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q1" value="0" required> สบายดีไหม</label>
+          <label><input type="radio" name="q1" value="1" required> สบายดี</label>
+          <label><input type="radio" name="q1" value="2" required> สวัสดีตอนกลางวัน</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="1" data-correct="สบายดีไหม">
+          <legend>3. Apa kabar? หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q2" value="0" required> ขอบคุณ</label>
+          <label><input type="radio" name="q2" value="1" required> สบายดีไหม</label>
+          <label><input type="radio" name="q2" value="2" required> สบายดี</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="0" data-correct="สบายดี">
+          <legend>4. Baik หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q3" value="0" required> สบายดี</label>
+          <label><input type="radio" name="q3" value="1" required> ขอบคุณ</label>
+          <label><input type="radio" name="q3" value="2" required> ฉันชื่อ ...</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="ขอบคุณ">
+          <legend>5. Terima kasih หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q4" value="0" required> ฉันชื่อ ...</label>
+          <label><input type="radio" name="q4" value="1" required> ฉันมาจากประเทศไทย</label>
+          <label><input type="radio" name="q4" value="2" required> ขอบคุณ</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <button type="submit">ตรวจคำตอบ</button>
+        <button type="reset">ทำใหม่</button>
+        <p class="result" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ===== ปุ่มนำทาง ===== -->
+    <div class="actions">
+      <a class="btn" href="index.html">หน้าหลัก</a>
+      <a class="btn" href="kategori2.html">หมวดถัดไป →</a>
+    </div>
+  </main>
+
+  <footer>Belajar Bahasa Indonesia • เรียนรู้ภาษาอินโดนีเซียด้วยตนเอง</footer>
+
+</body>
+</html>

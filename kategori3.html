@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ครอบครัวและชีวิตประจำวัน | Belajar Bahasa Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header>
+    <nav aria-label="เมนูหลัก">
+      <span class="brand">🇮🇩 Belajar Bahasa Indonesia</span>
+      <a href="index.html">หน้าหลัก</a>
+      <a href="kategori1.html">หมวด 1</a>
+      <a href="kategori2.html">หมวด 2</a>
+      <a href="kategori3.html" aria-current="page">หมวด 3</a>
+      <a href="kategori4.html">หมวด 4</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <div class="hero">
+      <p>หมวดที่ 3 🏡</p>
+      <h1>ครอบครัวและชีวิตประจำวัน</h1>
+      <p lang="id">Keluarga dan Kehidupan Sehari-hari</p>
+    </div>
+
+    <!-- ===== คำศัพท์ ===== -->
+    <section>
+      <h2>คำศัพท์ • Kosakata</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Bahasa Indonesia</th>
+            <th>ภาษาไทย</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td lang="id">Ayah</td><td>พ่อ</td></tr>
+          <tr><td lang="id">Ibu</td><td>แม่</td></tr>
+          <tr><td lang="id">Kakak</td><td>พี่</td></tr>
+          <tr><td lang="id">Adik</td><td>น้อง</td></tr>
+          <tr><td lang="id">Keluarga</td><td>ครอบครัว</td></tr>
+          <tr><td lang="id">Bangun tidur</td><td>ตื่นนอน</td></tr>
+          <tr><td lang="id">Mandi</td><td>อาบน้ำ</td></tr>
+          <tr><td lang="id">Belajar</td><td>เรียน</td></tr>
+          <tr><td lang="id">Makan</td><td>กิน</td></tr>
+          <tr><td lang="id">Tidur</td><td>นอน</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ===== บทสนทนา ===== -->
+    <section>
+      <h2>บทสนทนา • Percakapan</h2>
+      <div class="dialog">
+        <strong lang="id">A: Apa kegiatan Anda setiap pagi?</strong>
+        <div class="muted">คุณทำอะไรทุกเช้า</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Saya mandi dan makan.</strong>
+        <div class="muted">ฉันอาบน้ำและกินอาหาร</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">A: Dengan siapa Anda makan?</strong>
+        <div class="muted">คุณกินอาหารกับใคร</div>
+      </div>
+      <div class="dialog">
+        <strong lang="id">B: Dengan keluarga saya.</strong>
+        <div class="muted">กับครอบครัวของฉัน</div>
+      </div>
+    </section>
+
+    <!-- ===== แบบทดสอบ ===== -->
+    <section>
+      <h2>แบบทดสอบ • Latihan</h2>
+      <form class="quiz">
+        <fieldset data-answer="0" data-correct="พ่อ">
+          <legend>1. Ayah หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q0" value="0" required> พ่อ</label>
+          <label><input type="radio" name="q0" value="1" required> แม่</label>
+          <label><input type="radio" name="q0" value="2" required> พี่</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="แม่">
+          <legend>2. Ibu หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q1" value="0" required> พี่</label>
+          <label><input type="radio" name="q1" value="1" required> น้อง</label>
+          <label><input type="radio" name="q1" value="2" required> แม่</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="1" data-correct="พี่">
+          <legend>3. Kakak หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q2" value="0" required> ครอบครัว</label>
+          <label><input type="radio" name="q2" value="1" required> พี่</label>
+          <label><input type="radio" name="q2" value="2" required> น้อง</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="0" data-correct="น้อง">
+          <legend>4. Adik หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q3" value="0" required> น้อง</label>
+          <label><input type="radio" name="q3" value="1" required> ครอบครัว</label>
+          <label><input type="radio" name="q3" value="2" required> ตื่นนอน</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <fieldset data-answer="2" data-correct="ครอบครัว">
+          <legend>5. Keluarga หมายถึงอะไร?</legend>
+          <label><input type="radio" name="q4" value="0" required> ตื่นนอน</label>
+          <label><input type="radio" name="q4" value="1" required> อาบน้ำ</label>
+          <label><input type="radio" name="q4" value="2" required> ครอบครัว</label>
+          <p class="feedback" aria-live="polite"></p>
+        </fieldset>
+
+        <button type="submit">ตรวจคำตอบ</button>
+        <button type="reset">ทำใหม่</button>
+        <p class="result" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ===== ปุ่มนำทาง ===== -->
+    <div class="actions">
+      <a class="btn" href="index.html">หน้าหลัก</a>
+      <a class="btn" href="kategori4.html">หมวดถัดไป →</a>
+    </div>
+  </main>
+
+  <footer>Belajar Bahasa Indonesia • เรียนรู้ภาษาอินโดนีเซียด้วยตนเอง</footer>
+
+</body>
+</html>
